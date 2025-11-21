@@ -1,16 +1,37 @@
-# React + Vite
+# 🚀 Chat Input System with Smart Tagging (@ / #)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern chat input component built using **React**, **Redux Toolkit**, **Framer Motion**, and **TailwindCSS**.  
+Supports dynamic tagging, real-time suggestions, message storage, and a professional two-panel layout.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+### 🔹 Smart Trigger Detection
+- Type `@` or `#` to open real-time suggestions  
+- Requires at least **1 character** after trigger  
+- **No spaces allowed** while typing a tag  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔹 Dynamic Suggestions
+- Suggestions fetched from Redux state or backend  
+- Dynamically expandable (add new suggestions)  
+- Filtered in real-time as the user types  
 
-## Expanding the ESLint configuration
+### 🔹 Tag Chips
+- Tags appear above the input  
+- Each tag has a remove button (×)  
+- Removing a tag removes it from all messages  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🔹 Message System
+- Messages saved in `sessionStorage`
+- Messages contain text + selected tags
+- Clean scrollable left-panel chat UI
+
+### 🔹 UI / UX
+- TailwindCSS for layout & design  
+- Framer Motion animations  
+- Clean two-column UI  
+---
+
+
+
